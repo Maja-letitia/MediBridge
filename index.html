@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Sets the character type -->
+    <meta charset="UTF-8">
+
+    <!-- Makes the page fit phone and computer screens -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- The title shown on the browser tab -->
+    <title>MediBridge Patient Sign In</title>
+
+    <!-- Connects Font Awesome for the icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Connects the CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Main container for the sign in page -->
+    <div class="container">
+        <div class="picture">
+            <img src="image/f01a1ec8-de9e-46e5-a9e5-634d18256217_removalai_preview (2).png" alt="">
+        
+
+        <!-- Website heading -->
+        <h1 class="logo">MediBridge</h1>
+        </div>
+
+        <!-- Patient sign in heading -->
+        <h2> Sign In</h2>
+
+        <!-- Welcome message -->
+        <p class="welcome">
+            Welcome back! Sign in to access MediBridge
+            and connect with nearby pharmacies.
+        </p>
+
+        <!-- Sign in form -->
+        <form>
+
+            <!-- Username section -->
+            <div class="input-group">
+
+                <!-- Username label and person icon -->
+                <label for="username">
+                    <i class="fa-solid fa-user"></i>
+                    Username
+                </label>
+
+                <!-- Username input box -->
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter your username"
+                    required
+                >
+
+            </div>
+
+            <!-- Password section -->
+            <div class="input-group">
+
+                <!-- Password label and lock icon -->
+                <label for="password">
+                    <i class="fa-solid fa-lock"></i>
+                    Password
+                </label>
+
+                <!-- Password input and eye icon -->
+                <div class="password-box">
+
+                    <input
+                        type="password"
+                        id="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+
+                    <!-- Eye icon -->
+                    <i class="fa-solid fa-eye-slash eye-icon"></i>
+
+                </div>
+
+            </div>
+
+            <!-- Sign In button with arrow icon -->
+            <button type="submit" class="signin-button">
+
+                <i class="fa-solid fa-right-to-bracket"></i>
+
+                Sign In
+
+            </button>
+
+        </form>
+
+        <!-- Forgot password link -->
+        <a href="#" class="forgot-password">
+            Forgot Password?
+        </a>
+
+    </div>
+
+</body>
+</html>
