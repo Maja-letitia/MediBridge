@@ -1,0 +1,606 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #073d29;
+  background: #ffffff;
+}
+
+.page {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  overflow: hidden;
+}
+
+.hero {
+  min-height: 455px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 35px 5.3%;
+  background: linear-gradient(100deg, #f4fbf8 0%, #eef8f3 53%, #dcefe5 100%);
+  overflow: hidden;
+}
+
+.hero-content {
+  width: 54%;
+  position: relative;
+  z-index: 3;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.brand-mark {
+  width: 112px;
+  height: 92px;
+  border: 5px solid #08713d;
+  border-right-color: #59b83e;
+  border-radius: 55% 55% 50% 50%;
+  transform: rotate(-12deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  color: #08713d;
+}
+
+.brand-plus {
+  font-size: 67px;
+  line-height: 1;
+  font-weight: bold;
+  transform: rotate(12deg);
+}
+
+.brand-leaf {
+  position: absolute;
+  bottom: -7px;
+  right: 8px;
+  font-size: 40px;
+  color: #4cae35;
+  transform: rotate(15deg);
+}
+
+.brand h1 {
+  font-size: clamp(2.4rem, 4.3vw, 4.1rem);
+  line-height: 1;
+  letter-spacing: -2px;
+  color: #075333;
+}
+
+.brand h1 span,
+.hero-content h2 span {
+  color: #4bae35;
+}
+
+.tagline {
+  margin-top: 9px;
+  text-align: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+  font-style: italic;
+}
+
+.hero-content > h2 {
+  font-size: clamp(1.35rem, 2.2vw, 2rem);
+  line-height: 1.25;
+  margin-bottom: 22px;
+  color: #073d29;
+}
+
+.search-bar {
+  width: min(100%, 630px);
+  height: 58px;
+  display: flex;
+  align-items: center;
+  border: 1px solid #77aa8e;
+  border-radius: 35px;
+  background: #ffffff;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 65, 35, 0.08);
+}
+
+.search-icon {
+  padding: 0 15px 0 20px;
+  font-size: 35px;
+  line-height: 1;
+  color: #075333;
+}
+
+.search-bar input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: none;
+  outline: none;
+  font-size: 1.05rem;
+  color: #173f2d;
+}
+
+.search-bar button {
+  align-self: stretch;
+  min-width: 140px;
+  border: none;
+  border-radius: 35px;
+  padding: 0 25px;
+  background: #08763e;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.search-bar button:hover,
+.join-button:hover {
+  background: #04572e;
+}
+
+.trust-points {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 27px;
+}
+
+.trust-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 42px;
+  padding-right: 22px;
+  border-right: 2px solid #527764;
+  font-size: 0.98rem;
+  font-weight: bold;
+  line-height: 1.15;
+}
+
+.trust-item:last-child {
+  border-right: none;
+}
+
+.trust-icon {
+  color: #08763e;
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+
+.hero-visual {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 49%;
+  height: 100%;
+}
+
+.hero-photo {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(90deg, rgba(238, 248, 243, 0.1), rgba(0, 60, 30, 0.02)),
+    url("pharmacist.jpg");
+  background-size: cover;
+  background-position: center 35%;
+
+  border-radius: 50% 0% 50% 0%;
+}
+
+.green-swoosh {
+  position: absolute;
+  width: 115%;
+  height: 90px;
+  right: -8%;
+  bottom: -43px;
+  border-radius: 50%;
+  background: #08763e;
+  transform: rotate(-7deg);
+  z-index: 1;
+}
+
+.medicine-badge {
+  position: absolute;
+  z-index: 2;
+  left: 8%;
+  top: 32%;
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  background: rgba(31, 169, 63, 0.82);
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  font-size: 3.4rem;
+  box-shadow: 0 5px 20px rgba(0, 70, 30, 0.12);
+}
+
+.medicine-badge .pill {
+  transform: rotate(-35deg);
+}
+
+.medicine-badge .bottle {
+  font-size: 3.8rem;
+}
+
+.services {
+  padding: 0 2.5% 28px;
+  position: relative;
+  background: #ffffff;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  margin: 0 auto 8px;
+  padding-top: 3px;
+}
+
+.section-heading h2 {
+  font-size: clamp(2rem, 3vw, 2.8rem);
+  color: #075333;
+}
+
+.section-heading span {
+  width: 150px;
+  height: 2px;
+  background: #56a94a;
+}
+
+.service-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.service-card {
+  min-height: 190px;
+  padding: 0;
+  border-radius: 22px;
+  background: #eff9f2;
+  border: 1px solid #e0f0e5;
+  box-shadow: 0 3px 8px rgba(0, 60, 30, 0.08);
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  
+}
+.service-card1{
+  justify-content: center;
+  min-height: 190px;
+  padding: 0;
+  border-radius: 22px;
+  background: #eff9f2;
+  border: 1px solid #e0f0e5;
+  box-shadow: 0 3px 8px rgba(0, 60, 30, 0.08);
+  text-align: center;
+  font-size: 32px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  }
+
+.service-icon {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: #08763e;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3.3rem;
+  line-height: 1;
+  margin-bottom: 8px;
+  margin-left: 85px;
+}
+.service-card img{
+  
+  width: 450px;
+  height:250px;
+  object-fit: cover;
+  margin-top: 25px;
+ 
+}
+.image1,
+.image3{
+  margin-left: 350px;
+  clip-path: ellipse(100% 100% at 100% 50%);
+}
+.image2,
+.image4{
+  border-radius: 30px 100px 100px 30px;
+  margin-right: 200px;
+  margin-left: 85px;
+}
+.service-icon.scales {
+  background: transparent;
+  color: #08763e;
+  font-size: 4rem;
+}
+
+.service-icon.location {
+  background: transparent;
+  color: #08763e;
+  font-size: 4rem;
+}
+
+.service-icon.bell {
+  background: transparent;
+  border: 2px solid #08763e;
+  color: #08763e;
+  font-size: 2.7rem;
+}
+
+.service-card strong {
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+  color: #073d29;
+}
+
+.service-card p {
+  font-size: 1rem;
+  line-height: 1.35;
+  color: #173f2d;
+}
+
+.call-to-action {
+  min-height: 112px;
+  margin: 0 2.1% 18px;
+  padding: 18px 2.5%;
+  border-radius: 24px;
+  background: #c9f0c7;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.call-to-action h2 {
+  flex: 1;
+  text-align: center;
+  color: #075333;
+  font-size: clamp(1.4rem, 2.5vw, 2.3rem);
+  font-style: italic;
+}
+
+.join-button {
+  flex-shrink: 0;
+  padding: 16px 25px;
+  border-radius: 35px;
+  background: #075f36;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.98rem;
+}
+
+.join-button span {
+  margin-left: 8px;
+  font-size: 1.3rem;
+}
+
+.logo{
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 1000px) {
+  .hero {
+    min-height: 420px;
+    padding-left: 4%;
+  }
+
+  .hero-content {
+    width: 60%;
+  }
+
+  .hero-visual {
+    width: 45%;
+    opacity: 0.85;
+  }
+
+  .medicine-badge {
+    width: 125px;
+    height: 125px;
+    font-size: 2.5rem;
+    left: 0;
+  }
+
+  .trust-points {
+    gap: 12px;
+  }
+
+  .trust-item {
+    padding-right: 12px;
+    font-size: 0.85rem;
+  }
+
+  
+  .service-card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .service-card1{
+    font-size: 20px;
+  }
+  
+  .service-card img{
+    display: none;
+  }
+  .service-icon{
+    margin: auto;
+  }
+
+  .call-to-action {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .call-to-action h2 {
+    min-width: 55%;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .hero {
+    min-height: auto;
+    padding: 28px 6% 30px;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .brand {
+    gap: 12px;
+    margin-bottom: 22px;
+  }
+
+  .brand-mark {
+    width: 72px;
+    height: 65px;
+    border-width: 3px;
+  }
+
+  .brand-plus {
+    font-size: 45px;
+  }
+
+  .brand-leaf {
+    font-size: 26px;
+  }
+
+  .brand h1 {
+    font-size: 2.35rem;
+    letter-spacing: -1px;
+  }
+
+  .tagline {
+    font-size: 0.9rem;
+    text-align: left;
+  }
+
+  .hero-content > h2 {
+    font-size: 1.45rem;
+    line-height: 1.3;
+  }
+
+  .desktop-break {
+    display: none;
+  }
+
+  .hero-visual {
+    display: none;
+  }
+
+  .search-bar {
+    height: 52px;
+  }
+
+  .search-icon {
+    padding-left: 13px;
+    padding-right: 8px;
+  }
+
+  .search-bar input {
+    font-size: 0.9rem;
+  }
+
+  .search-bar button {
+    min-width: 88px;
+    padding: 0 14px;
+  }
+
+  .trust-points {
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 22px;
+  }
+
+  .trust-item {
+    gap: 5px;
+    padding-right: 8px;
+    font-size: 0.72rem;
+  }
+
+  .trust-icon {
+    font-size: 1.5rem;
+  }
+
+  .services {
+    padding: 8px 5% 22px;
+  }
+
+  .section-heading {
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+
+  .section-heading h2 {
+    font-size: 1.8rem;
+    white-space: nowrap;
+  }
+
+  .section-heading span {
+    width: 45px;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .service-card {
+    min-height: 160px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    
+  }
+  .service-icon{
+    margin: auto;
+  }
+  .service-card img{
+    display: none;
+  }
+
+  .call-to-action {
+    margin: 0 5% 18px;
+    padding: 20px 15px;
+    gap: 14px;
+  }
+
+  .image1{
+    display: none;
+  }
+
+  .call-to-action h2 {
+    min-width: 100%;
+    font-size: 1.45rem;
+  }
+
+  .join-button {
+    padding: 13px 20px;
+    font-size: 0.9rem;
+  }
+}
